@@ -5,9 +5,7 @@ class Solution {
         int max = 0;
         for(int i = 1; i <= 26; i++)
         {
-            int l = 0, r = 0;
-            int unique = 0;
-            int count = 0;
+            int l = 0, r = 0,unique = 0,count = 0;
             HashMap<Character,Integer> hm = new HashMap<>();
             while(r < n)
             {
