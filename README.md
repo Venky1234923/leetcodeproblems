@@ -34,8 +34,17 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/Venky1234923/leetcodeproblems/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Venky1234923/leetcodeproblems/tree/master/0992-subarrays-with-k-different-integers) |
+| [2104-sum-of-subarray-ranges](https://github.com/Venky1234923/leetcodeproblems/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Venky1234923/leetcodeproblems/tree/master/0992-subarrays-with-k-different-integers) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Venky1234923/leetcodeproblems/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Venky1234923/leetcodeproblems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
